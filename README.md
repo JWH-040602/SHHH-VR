@@ -8,7 +8,7 @@ Meta Quest 3 핸드트래킹 전용으로, 컨트롤러 없이 실제 의자에 
 ![SHHH! 대표 장면](docs/cover.png)
 
 ## 링크
-- 플레이 영상: https://drive.google.com/file/d/1Sybmv5LMUNcUBtxU3au_N69qEtWx7_aP/view?usp=sharing
+- 플레이 영상: https://youtu.be/OTXR3NJvolU
 - APK 다운로드 (Meta Quest 3): 
 https://drive.google.com/file/d/1_H1QS_xx5ww0wN97WmFkP12CxMq2n_Gu/view?usp=sharing 
 
