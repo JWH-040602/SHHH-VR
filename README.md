@@ -5,7 +5,7 @@ Meta Quest 3 핸드트래킹 전용으로, 컨트롤러 없이 실제 의자에 
 
 중앙대학교 예술공학부 캡스톤 디자인 2026-2 · 팀 MANIAC
 
-![SHHH! 대표 장면](docs/cover.jpg)
+![SHHH! 대표 장면](docs/cover.png)
 
 ## 링크
 - 플레이 영상: https://drive.google.com/file/d/1Sybmv5LMUNcUBtxU3au_N69qEtWx7_aP/view?usp=sharing
@@ -26,8 +26,8 @@ https://drive.google.com/file/d/1_H1QS_xx5ww0wN97WmFkP12CxMq2n_Gu/view?usp=shari
 
 | | |
 | --- | --- |
-| ![씬 1 과자](docs/scene1.jpg) | ![씬 2 잡상인](docs/scene2.jpg) |
-| ![씬 3 휴대폰](docs/scene3.jpg) | ![씬 4 코골이](docs/scene4.jpg) |
+| ![씬 1 과자](docs/scene1.png) | ![씬 2 잡상인](docs/scene2.png) |
+| ![씬 3 휴대폰](docs/scene3.png) | ![씬 4 코골이](docs/scene4.png) |
 
 ## 개발 환경
 - Unity 6 (6000.0.64f1), URP
